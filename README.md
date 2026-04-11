@@ -7,8 +7,9 @@
 > full stack developer · educator turned engineer
 
 ## 🔧 tech stack
- 
-**Languages & Databases** &nbsp;·&nbsp; `JavaScript` `TypeScript` `Ruby` `SQL` `PostgreSQL` `MongoDB`  
-**Web Development** &nbsp;·&nbsp; `React` `Node.js` `Express` `Ruby on Rails` `GraphQL` `HTML/CSS` `Bootstrap`  
-**Tools & DevOps** &nbsp;·&nbsp; `Docker` `Git` `Postman` `CI/CD` `RESTful APIs`  
-**Workflow** &nbsp;·&nbsp; `Agile` `Scrum` `ClickUp`
+
+**Languages** &nbsp;·&nbsp; `JavaScript` `TypeScript` `Ruby` `HTML` `CSS` `SQL`
+**Frameworks & Libraries** &nbsp;·&nbsp; `React` `Ruby on Rails` `Node.js` `Express` `GraphQL` `Tailwind CSS` `Bootstrap` 
+**Databases** &nbsp;·&nbsp; `PostgresSQL` `MongoDB`
+**Tools & Practices** &nbsp;·&nbsp; `Git` `REST APIs` `CI/CD` `JWT Authentication` `Agile/Scrum`
+**Testing** &nbsp;·&nbsp; `Playwright` `RSpec` `Jest`
