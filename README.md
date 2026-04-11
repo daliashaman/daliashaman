@@ -8,8 +8,8 @@
 
 ## 🔧 tech stack
 
-**Languages** &nbsp;·&nbsp; `JavaScript` `TypeScript` `Ruby` `HTML` `CSS` `SQL`
-**Frameworks & Libraries** &nbsp;·&nbsp; `React` `Ruby on Rails` `Node.js` `Express` `GraphQL` `Tailwind CSS` `Bootstrap` 
-**Databases** &nbsp;·&nbsp; `PostgresSQL` `MongoDB`
-**Tools & Practices** &nbsp;·&nbsp; `Git` `REST APIs` `CI/CD` `JWT Authentication` `Agile/Scrum`
-**Testing** &nbsp;·&nbsp; `Playwright` `RSpec` `Jest`
+**Languages:** JavaScript, TypeScript, Ruby, HTML, CSS, SQL  
+**Frameworks & Libraries:** React, Ruby on Rails, Node.js, Express, GraphQL, Tailwind CSS, Bootstrap  
+**Databases:** PostgreSQL, MongoDB  
+**Tools & Practices:** Git, REST APIs, CI/CD, JWT Authentication, Agile/Scrum  
+**Testing:** Playwright, RSpec, Jest
